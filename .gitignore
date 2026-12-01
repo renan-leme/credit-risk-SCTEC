@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+E Commerce Dataset.xlsx - E Comm.csv
+/*.pdf
