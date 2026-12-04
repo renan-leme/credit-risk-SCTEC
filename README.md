@@ -66,7 +66,7 @@ In Jupyter, use the **Python 3 (ipykernel)** kernel from the virtual environment
 | `loan_percent_income` | Source loan-to-income ratio on the 0–1 scale. Excluded from the predictors because the calculated ratio carries essentially the same information |
 | `cb_person_default_on_file` | Whether the borrower's credit history shows a prior default |
 | `cb_person_cred_hist_length` | Length of the borrower's credit history in years |
-| `comprometimento_renda` | Calculated income commitment in percent, `(loan_amnt / person_income) * 100` |
+| `income_commitment` | Calculated income commitment in percent, `(loan_amnt / person_income) * 100` |
 
 ## Notebook walkthrough
 
