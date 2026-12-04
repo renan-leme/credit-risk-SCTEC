@@ -85,7 +85,9 @@ The scaler is fitted on the balanced training data. The Decision Tree receives u
 
 Development is organized into separate branches by phase. The `main` branch contains the integrated submission.
 
-- `fase/eda` covers setup and data exploration.
-- `fase/data-prep` covers cleaning, feature engineering, encoding, balancing, and scaling.
-- `fase/modelagem` covers the hyperparameter comparison.
-- `fase/avaliacao` covers the final evaluation and documentation.
+- `phase/eda` covers setup and data exploration.
+- `phase/data-prep` covers cleaning, feature engineering, encoding, balancing, and scaling.
+- `phase/modeling` covers the hyperparameter comparison.
+- `phase/evaluation` covers the final evaluation and documentation.
+- `phase/review` covers the notebook explanations and model comparison charts.
+- `phase/scaling` covers the display of scaled means in scientific notation.
